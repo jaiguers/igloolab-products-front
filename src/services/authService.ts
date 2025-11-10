@@ -28,7 +28,7 @@ export const loginRequest = async (payload: LoginRequest): Promise<LoginResponse
 };
 
 export const registerRequest = async (payload: RegisterRequest): Promise<RegisterResponse> => {
-  const { data } = await apiClient.post<RegisterResponse>('/auth/register', payload);
+  const { data } = await apiClient.post<RegisterResponse>('/users', payload);
   return data;
 };
 
